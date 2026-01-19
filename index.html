@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TOPSIS Web Service</title>
+    <style>
+        body { font-family: Arial; display: flex; justify-content: center; margin-top: 50px; }
+        .container { border: 1px solid #ccc; padding: 20px; width: 400px; }
+        .row { margin-bottom: 15px; display: flex; justify-content: space-between; }
+        input { width: 250px; }
+        button { background-color: orange; border: none; padding: 10px 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>Topsis Web Service</h3>
+        <form method="POST" enctype="multipart/form-data">
+            <div class="row">
+                <label>File Name</label>
+                <input type="file" name="file" required>
+            </div>
+            <div class="row">
+                <label>Weights</label>
+                <input type="text" name="weights" placeholder="1,1,1,1" required>
+            </div>
+            <div class="row">
+                <label>Impacts</label>
+                <input type="text" name="impacts" placeholder="+,-,+,+" required>
+            </div>
+            <div class="row">
+                <label>Email Id</label>
+                <input type="email" name="email" placeholder="example@gmail.com" required>
+            </div>
+            <center><button type="submit">Submit</button></center>
+        </form>
+    </div>
+</body>
+</html>
