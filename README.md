@@ -18,3 +18,5 @@ Input Validation:
 * Input Parameters: Enter weights (e.g., 1,1,1,1) and impacts (e.g., +,+,-,+).
 * Submit: Upon submission, the server processes the TOPSIS algorithm, generating scores and ranks.
 * Receive Result: The final processed CSV is emailed to the user.
+
+http://127.0.0.1:5000/
